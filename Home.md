@@ -18,4 +18,21 @@ global是對整台電腦全域變數做設定, 所以之後git init的時候自�
 可以使用下面cmd查看  
 > git config --list  
   
-
+## 下載專案  
+從網誌上看到只要下  
+> git clone git@github.com:killelder/Kled_MachineLearning_Note.git  
+  
+這時因為user name和mail跟github上面設置的不一樣, 出現了下面的error message  
+Warning: Permanently added 'github.com,192.30.253.112' (RSA) to the list of known hosts.  
+git@github.com: Permission denied (publickey).  
+fatal: Could not read from remote repository.  
+  
+Please make sure you have the correct access rights  
+and the repository exists.  
+  
+有兩個方式, 第一個是要設置公鑰甚麼的(這邊我研究完再回來寫)  
+比較簡單的方式是, 使用HTTPS的方式下載(預設是SSH)  
+這樣會變成  
+> git clone https://github.com/killelder/Kled_MachineLearning_Note.git  
+  
+Unpacking objects: 100% (4/4), done.  
