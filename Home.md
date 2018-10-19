@@ -111,3 +111,20 @@ master就是主幹線
 > git merge branchname  
   
 如果此時發生衝突了, 就跟push/pull那邊講得一樣, 解決以後再重新merge就可以成功  
+  
+因為commit 是一串亂碼太難記得了, 所以git可以使用tag來幫助我們更快找到要的commit
+> git tag "tagname" "commitname"  
+  
+要切換就使用  
+> git checkout "tagname"  
+  
+要移除tag就使用  
+> git tag -d "tagname"  
+  
+git reset  
+是讓repo回到某一個節點的狀態  
+git reset --soft  
+只有檔案庫裏頭的資料會變更, 索引和資料夾都不會受影響  
+git reset --mixed  
+預設的狀態, 會回復成指定節點的狀態  
+git reset --hard  
