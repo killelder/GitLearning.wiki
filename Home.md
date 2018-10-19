@@ -124,7 +124,18 @@ master就是主幹線
 git reset  
 是讓repo回到某一個節點的狀態  
 git reset --soft  
-只有檔案庫裏頭的資料會變更, 索引和資料夾都不會受影響  
+把reset過程中的修改拿出來放再暫存區  
 git reset --mixed  
-預設的狀態, 會回復成指定節點的狀態  
+把reset過程中的修改放到未add的狀態  
 git reset --hard  
+直接捨棄掉reset過程中的檔案  
+  
+## Reset後想要救回來怎麼辦  
+參考[不小心使用Reset救的回來嗎](https://gitbook.tw/chapters/using-git/restore-hard-reset-commit.html)  
+reset過後, 那些東西並不是真的完全消失了,  
+如果記得之前最後的commit ID, 直接git reset ID回去就好  
+如果不記得可以參考  
+> git reflog  
+  
+裡面有紀錄HEAD的移動, 這樣就可以找到最後的commit ID, reset回去  
+  
