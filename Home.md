@@ -36,3 +36,21 @@ and the repository exists.
 > git clone https://github.com/killelder/Kled_MachineLearning_Note.git  
   
 Unpacking objects: 100% (4/4), done.  
+  
+### SSH解法  
+使用SSH方式下載必須要有SSH key  
+出現這個問題是因為沒有在github帳號添加SSH key  
+解決方法如下  
+> ssh-keygen -t rsa -C "username" (注：username為你git上的用户名)  
+  
+然後會出現  
+Enter file in which to save the key : (儲存key的地方)  
+Enter passphrase (empty for no passphrase):  
+Enter same passphrase again:  
+這時候只要一直按enter到key的圖像產生  
+The key's randomart image is:  
+  
+去剛剛儲存key的地方打開id_rsa.pub  
+然後把整個文件複製到github->Setting->SSH Key->New SSH Key  
+這時候再使用SSH clone就成功了  
+  
