@@ -54,3 +54,17 @@ The key's randomart image is:
 然後把整個文件複製到github->Setting->SSH Key->New SSH Key  
 這時候再使用SSH clone就成功了  
   
+## 開始使用Git  
+幾個簡單基本的指令git init, git add, git commit......就先暫時不說  
+這幾個概念也都是比較好了解的  
+以下進入幾個我比較想知道的技巧或我覺得好用的  
+  
+### 當add了以後想移出暫存區的話  
+若該檔案不在repository內 :  
+> git rm –cached 檔案名稱  
+  
+若檔案已經在repository內 :  
+> git reset HEAD 檔案名稱  
+  
+下面是[Git新手入門Part2的部分](https://kopu.chat/2017/01/18/git%E6%96%B0%E6%89%8B%E5%85%A5%E9%96%80%E6%95%99%E5%AD%B8-part-2/)  
+## 推送程式碼至Remote端(Push/Pull)  
