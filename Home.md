@@ -68,3 +68,19 @@ The key's randomart image is:
   
 下面是[Git新手入門Part2的部分](https://kopu.chat/2017/01/18/git%E6%96%B0%E6%89%8B%E5%85%A5%E9%96%80%E6%95%99%E5%AD%B8-part-2/)  
 ## 推送程式碼至Remote端(Push/Pull)  
+如果要直接把local端的repo上傳到GitHub上面, 要先在GitHub上面建一個根本地端同樣名字的project  
+> git remote add origin https://github.com/xxxx/xxx.git  
+> git push -u origin master  
+  
+### 如果同時Remote上面的commit跟我們Local的commit有衝突  
+進行git pull的時候  
+就會出現  
+Auto-merging  
+CONFLICT (content): Merge conflict in  
+Automatic merge failed; fix conflicts and then commit the result.  
+  
+此時automerge失敗, 必須自己走動merge  
+然後再一次git add, git commit  
+最後git push  
+  
+
