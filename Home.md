@@ -83,4 +83,31 @@ Automatic merge failed; fix conflicts and then commit the result.
 然後再一次git add, git commit  
 最後git push  
   
-
+## 切換(checkout), 開分支(branch), 融合(merge)  
+git 另外一個特點就是可以建立branch, 讓某個branch獨立開發某種功能  
+待開發完成再回去主線  
+master就是主幹線  
+建立branch的方式很簡單  
+> git branch xxx  
+  
+上面的方式是根據現在最新的commit去開啟一個支線  
+如果想要從指定的點去開啟branch的話就要  
+> git checkout xxxxxxxxxxxxxx  
+> git branch xxxx  
+  
+上面都只是建立branch, 還沒有切換過去那個branch  
+所以必須要  
+> git checkout branchname  
+  
+要看現在所有的branch  
+> git branch -a  
+  
+當不想要這條branch  
+> git branch -d branchname  
+  
+當branch 開發完成之後想要merge回去master  
+先切到master, 再下merge  
+> git checkout master  
+> git merge branchname  
+  
+如果此時發生衝突了, 就跟push/pull那邊講得一樣, 解決以後再重新merge就可以成功  
