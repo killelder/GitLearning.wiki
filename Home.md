@@ -141,3 +141,27 @@ reset過後, 那些東西並不是真的完全消失了,
   
 裡面有紀錄HEAD的移動, 這樣就可以找到最後的commit ID, reset回去  
   
+## Git grep  
+找關鍵字  
+> git grep -e "string1" -e "string2" commit xxxxx  
+> git grep -r "string1" --and \(-e "string2" -e "string3" \) commit xxxxx  
+  
+## Git blame  
+要找哪一行最後是誰改的  
+> git blame startline, endline filename  
+  
+## 暫存還沒commit的檔案  
+這功能是為了改code改到一半, 還沒有要上到commit的時候  
+卻有其他比較急的工作要先做, 所以先把改到一半的檔案暫存起來  
+> git stash save  
+> git stash pop  
+  
+當進行pop以後, 暫存的東西就不在了  
+  
+## 清理Git資料庫  
+> git gc --xxxx  
+  
+--aggressive : 仔細檢查  
+--auto : git會先判斷要不要清理  
+--no-prune : 不要清理掉檔案, 只要做整理就好  
+  
