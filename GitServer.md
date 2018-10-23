@@ -13,14 +13,20 @@ export-all 代表全部的git repo都開放給知道IP連結的人使用
 > git clone git://IP/folder1/folder2  
   
 2. 建立一個branch  
-> git branch master  
-> git checkout master  
+> git branch mymaster  
+> git checkout mymaster  
   
-3. push之前需要先進行pull  
+3. push之前需要先pull remote端的origin的master branch  
 > git pull origin master  
   
 這時候可能會發生conflict, 進行merge完, commit以後  
 
 4. 最後一步 
-> git push -u origin master  
+> git push -u origin mymaster  
   
+但這個時候我hang住了, 查了一下解法  
+[Git Push Not working for git:// protocol servers](https://github.com/git-for-windows/git/issues/907)  
+可以再設置  
+> git config --global sendpack.sideband false  
+  
+這樣就可以push成功了
