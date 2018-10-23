@@ -32,7 +32,7 @@ fatal: Could not read from remote repository.
 Please make sure you have the correct access rights  
 and the repository exists.  
   
-有兩個方式, 第一個是要設置公鑰甚麼的(這邊我研究完再回來寫)  
+有兩個方式, 第一個是要設置公鑰甚麼的  
 比較簡單的方式是, 使用HTTPS的方式下載(預設是SSH)  
 這樣會變成  
 > git clone https://github.com/killelder/Kled_MachineLearning_Note.git  
