@@ -49,3 +49,7 @@ export-all 代表全部的git repo都開放給知道IP連結的人使用
 [14744] error: To squelch this message and still keep the default behaviour, set
 [14744] error: 'receive.denyCurrentBranch' configuration variable to 'refuse'.
 ```
+在Server端設置  
+> git config receive.denyCurrentBranch ignore  
+  
+就可以解決這個問題了, 但詳細造成這個原因我還不太懂, 好像是branch打架?  
