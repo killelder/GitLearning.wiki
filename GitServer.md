@@ -29,4 +29,23 @@ export-all 代表全部的git repo都開放給知道IP連結的人使用
 可以再設置  
 > git config --global sendpack.sideband false  
   
-這樣就可以push成功了
+這樣就可以push成功了  
+但還會遇到另一個問題  
+```
+[11316] error: To squelch this message and still keep the default behaviour, set
+[11316] error: 'receive.denyCurrentBranch' configuration variable to 'refuse'.
+[14744] error: refusing to update checked out branch: refs/heads/master
+[14744] error: By default, updating the current branch in a non-bare repository
+[14744] error: is denied, because it will make the index and work tree inconsistent
+[14744] error: with what you pushed, and will require 'git reset --hard' to match
+[14744] error: the work tree to HEAD.
+[14744] error:
+[14744] error: You can set 'receive.denyCurrentBranch' configuration variable to
+[14744] error: 'ignore' or 'warn' in the remote repository to allow pushing into
+[14744] error: its current branch; however, this is not recommended unless you
+[14744] error: arranged to update its work tree to match what you pushed in some
+[14744] error: other way.
+[14744] error:
+[14744] error: To squelch this message and still keep the default behaviour, set
+[14744] error: 'receive.denyCurrentBranch' configuration variable to 'refuse'.
+```
