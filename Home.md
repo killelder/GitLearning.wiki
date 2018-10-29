@@ -165,3 +165,14 @@ reset過後, 那些東西並不是真的完全消失了,
 --auto : git會先判斷要不要清理  
 --no-prune : 不要清理掉檔案, 只要做整理就好  
   
+## 另外一個fatal error, buffer設定不夠大  
+git pull下來發生  
+> git pull early eof unpack-objects failed  
+  
+嘗試刪除後重新用git clone也發生error  
+> fatal: error in sideband demultiplexer  
+  
+從這篇[stackoverflow解答](https://stackoverflow.com/questions/6842687/the-remote-end-hung-up-unexpectedly-while-git-cloning)  
+把postbuffer size調大就可以了  
+> git config --global http.postBuffer 1048576000  
+  
