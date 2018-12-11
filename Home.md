@@ -8,7 +8,15 @@ Git 在台灣網路上的資源還算豐富,  因此直接參考網路上的中�
 這邊只是我自己學習做的筆記  
   
 **[架設簡易的Git Server](https://github.com/killelder/GitLearning/wiki/GitServer)**  
-
+  
+幾個基本名詞  
+**Repository (數據庫)**  
+用來保存歷史程式碼, 文件等等  
+**Local (本地端)**  
+個人開發的機台  
+**Remote(遠端)**  
+共用的伺服器  
+  
 ## 設定Git  
 > git --version  
 > git config --global user.name "xxxxx"  
