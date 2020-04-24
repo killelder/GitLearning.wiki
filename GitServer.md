@@ -1,9 +1,10 @@
 ## Git Daemon建立Git Server  
 ### Server端  
-1. 啟動Git Bash程式  
-2. 切換到git資料夾下  
-3. 執行  
-> git daemon --export-all --enable=receive-pack  
+1. 使用linux system  
+2. 安裝/設定samba  
+3. 安裝git  
+4. 設定SSH key權限
+> git daemon --export-all --enable=receive-pack &  
   
 export-all 代表全部的git repo都開放給知道IP連結的人使用  
 --enable=receive-pack 代表可以讓其他人修改  
