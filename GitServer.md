@@ -3,7 +3,17 @@
 1. 使用linux system  
 2. 安裝/設定samba  
 3. 安裝git  
-4. 設定SSH key權限
+4. 設定SSH key權限  
+  
+## 建立純Git公資料庫  
+> git init --bare --shared  
+
+## Git 連結方式  
+可以參考[Git-協議](https://git-scm.com/book/en/v2/Git-on-the-Server-The-Protocols)  
+HTTPS協議  
+SSH協議  
+Git協議  
+Git協議最快最簡單, 沒有權限的設定  
 > git daemon --export-all --enable=receive-pack &  
   
 export-all 代表全部的git repo都開放給知道IP連結的人使用  
