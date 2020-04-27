@@ -10,16 +10,16 @@
 
 ## Git 連結方式  
 可以參考[Git-協議](https://git-scm.com/book/en/v2/Git-on-the-Server-The-Protocols)  
-###HTTPS協議  
+### HTTPS協議  
 現在最流行的方式, 可以加密身分進行驗證  
 但是設置有點棘手  
 不適合自己內部架設使用  
 
-###SSH協議  
+### SSH協議  
 SSH很簡單架設同時擁有權限管制的能力  
 > git clone ssh://[user]@[ip]/[path]  
 
-###Git協議  
+### Git協議  
 Git協議最快最簡單, 沒有權限的設定  
 > git daemon --export-all --enable=receive-pack &  
   
